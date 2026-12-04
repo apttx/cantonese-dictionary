@@ -46,7 +46,7 @@
     "prettier-plugin-jsdoc": "1.8.1",
     "prettier-plugin-svelte": "4.1.1",
     "svelte": "5.59.2",
-    "svelte-check": "4.7.8",
+    "svelte-check": "4.7.9",
     "svelte-eslint-parser": "1.13.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
