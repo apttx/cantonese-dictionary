@@ -121,8 +121,8 @@ importers:
         specifier: 8.74.0
         version: 8.74.0(eslint@10.16.0)(typescript@6.0.3)
       '@unocss/reset':
-        specifier: 66.13.0
-        version: 66.13.0
+        specifier: 66.13.1
+        version: 66.13.1
       '@urql/core':
         specifier: 6.0.3
         version: 6.0.3(graphql@17.1.0)
@@ -1310,8 +1310,8 @@ packages:
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@unocss/reset@66.13.0':
-    resolution: {integrity: sha512-pLO7YxYPoKNRAyfeWK0szaow/8V7uCoKjARiUZ6vKKPdTFYXAI182PD6rarLozS13KQjjtjYfBmKNkbs843GHg==}
+  '@unocss/reset@66.13.1':
+    resolution: {integrity: sha512-1ckM8nAqmrw6BDNl+Y2rxBE875fln7m/BXk7ZK5OSgn7ppo0msAX8vgwzGRDpn/TExDuT5tpRWw9glnOcyzImA==}
 
   '@urql/core@6.0.3':
     resolution: {integrity: sha512-0F39XWR21+IVLJfsqBvLShvoSzxT6h6wWXwrDhN8j9J+IEVOpQIUNHwpgjsp+2ePzn9aCH+rpDonn3HOAUnn9A==}
@@ -4025,7 +4025,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@unocss/reset@66.13.0': {}
+  '@unocss/reset@66.13.1': {}
 
   '@urql/core@6.0.3(graphql@17.1.0)':
     dependencies:

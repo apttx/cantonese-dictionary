@@ -33,7 +33,7 @@
     "@types/eslint__js": "9.14.0",
     "@types/node": "26.6.11",
     "@typescript-eslint/parser": "8.74.0",
-    "@unocss/reset": "66.13.0",
+    "@unocss/reset": "66.13.1",
     "@urql/core": "6.0.3",
     "concurrently": "10.1.0",
     "eslint": "10.16.0",
