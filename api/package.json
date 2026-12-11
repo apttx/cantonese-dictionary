@@ -31,7 +31,7 @@
     "@rollup/plugin-terser": "1.1.0",
     "@rollup/plugin-typescript": "12.3.1",
     "@rollup/plugin-virtual": "3.1.0",
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/parser": "8.75.0",
     "concurrently": "10.1.0",
     "eslint": "10.16.0",
     "globals": "17.15.0",
@@ -40,6 +40,6 @@
     "rollup": "4.70.0",
     "rollup-plugin-copy": "3.5.0",
     "tsx": "4.23.15",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.75.0"
   }
 }
