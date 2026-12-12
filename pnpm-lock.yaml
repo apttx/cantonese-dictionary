@@ -15,7 +15,7 @@ importers:
         version: 17.1.0
       graphql-yoga:
         specifier: ^6.0.0
-        version: 6.1.1(graphql@17.1.0)
+        version: 6.2.0(graphql@17.1.0)
       sqlite3:
         specifier: ^6.0.0
         version: 6.0.1
@@ -251,16 +251,16 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@envelop/core@6.0.1':
-    resolution: {integrity: sha512-wFH1atHzCeK+iFOpWOdbpybDh9SIujMsLMDxH4WvVGa/SIMZ4ktLxH4/7Zqr9d4pT7O1r6eDQd3j981OfusZtQ==}
+  '@envelop/core@6.0.2':
+    resolution: {integrity: sha512-ij63axb9Pq+fpdXWA2JFiV8Kg/GV2oJfbCgv73M+Rih1pdhQBr/fA9ixPpdRuTYqdsTIW1bvRiVQS140Hvz8DA==}
     engines: {node: '>=22.15.0'}
 
   '@envelop/instrumentation@2.0.1':
     resolution: {integrity: sha512-BnHXPcYTGl6bskFwaeOwt7G2KwHhATOMfc2ojMno7QMFKBSxkmPs6o092LDJ+PTNHk7wv4pTIWhP4LsJkvHIew==}
     engines: {node: '>=22.15.0'}
 
-  '@envelop/types@6.0.1':
-    resolution: {integrity: sha512-3XOc8X4FRZdKFMmSVDlHJSBIK4jKtzBpnnoKwI7Qoq1k8aqpYHJg2IXnNKpdOubB9xKsWZvIlqSCOWtAg4td+A==}
+  '@envelop/types@6.0.2':
+    resolution: {integrity: sha512-KL+uTonR2rFX3kbQnnPjvVGoBHzhZ1wL3I3DBOoj78ZrjKAFHntQH+1ASY0WrFVNjMYubyznKxfqKGZCbAsUsA==}
     engines: {node: '>=22.15.0'}
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -1861,8 +1861,8 @@ packages:
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
 
-  graphql-yoga@6.1.1:
-    resolution: {integrity: sha512-N5LXp9W6o0sStOI7ILkhzYr4NSlf1PXgxHFH3/iCqaJDxm+xPT41nYOGtK+3brpUfVmjfDtJk1yd57qLshKj1w==}
+  graphql-yoga@6.2.0:
+    resolution: {integrity: sha512-JDMY7nMB2qzFcdU+dRMMaMRjl9leYoIqR31R4KJrYSQYKTuHYWZBbSCrdYuQ+fehBuoorRGxZGrv81iqFZZUzA==}
     engines: {node: '>=22.15.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -3090,10 +3090,10 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@envelop/core@6.0.1':
+  '@envelop/core@6.0.2':
     dependencies:
       '@envelop/instrumentation': 2.0.1
-      '@envelop/types': 6.0.1
+      '@envelop/types': 6.0.2
       '@whatwg-node/promise-helpers': 2.0.2
       tslib: 2.9.1
 
@@ -3102,7 +3102,7 @@ snapshots:
       '@whatwg-node/promise-helpers': 2.0.2
       tslib: 2.9.1
 
-  '@envelop/types@6.0.1':
+  '@envelop/types@6.0.2':
     dependencies:
       '@whatwg-node/promise-helpers': 2.0.2
       tslib: 2.9.1
@@ -4589,9 +4589,9 @@ snapshots:
 
   graceful-fs@4.2.12: {}
 
-  graphql-yoga@6.1.1(graphql@17.1.0):
+  graphql-yoga@6.2.0(graphql@17.1.0):
     dependencies:
-      '@envelop/core': 6.0.1
+      '@envelop/core': 6.0.2
       '@envelop/instrumentation': 2.0.1
       '@graphql-hive/logger': 1.2.0
       '@graphql-tools/executor': 4.1.10(graphql@17.1.0)
