@@ -37,7 +37,7 @@
     "globals": "17.15.0",
     "prettier": "3.10.3",
     "prettier-plugin-jsdoc": "1.8.1",
-    "rollup": "5.1.0",
+    "rollup": "5.2.0",
     "rollup-plugin-copy": "3.5.0",
     "tsx": "4.23.16",
     "typescript-eslint": "8.76.0"
