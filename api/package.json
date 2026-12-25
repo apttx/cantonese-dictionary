@@ -34,7 +34,7 @@
     "@typescript-eslint/parser": "8.76.0",
     "concurrently": "10.1.0",
     "eslint": "10.17.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "prettier": "3.10.3",
     "prettier-plugin-jsdoc": "1.8.1",
     "rollup": "5.2.0",
