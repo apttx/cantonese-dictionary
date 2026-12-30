@@ -54,8 +54,8 @@ importers:
         specifier: 3.10.3
         version: 3.10.3
       prettier-plugin-jsdoc:
-        specifier: 1.9.4
-        version: 1.9.4(prettier@3.10.3)
+        specifier: 1.10.0
+        version: 1.10.0(prettier@3.10.3)
       rollup:
         specifier: 5.2.1
         version: 5.2.1
@@ -151,8 +151,8 @@ importers:
         specifier: 2.2.0
         version: 2.2.0(postcss@8.5.35)(prettier@3.10.3)
       prettier-plugin-jsdoc:
-        specifier: 1.9.4
-        version: 1.9.4(prettier@3.10.3)
+        specifier: 1.10.0
+        version: 1.10.0(prettier@3.10.3)
       prettier-plugin-svelte:
         specifier: 4.1.1
         version: 4.1.1(prettier@3.10.3)(svelte@5.63.0(@typescript-eslint/types@8.77.0))
@@ -211,8 +211,8 @@ importers:
         specifier: 3.10.3
         version: 3.10.3
       prettier-plugin-jsdoc:
-        specifier: 1.9.4
-        version: 1.9.4(prettier@3.10.3)
+        specifier: 1.10.0
+        version: 1.10.0(prettier@3.10.3)
       sqlite3:
         specifier: 6.0.1
         version: 6.0.1
@@ -2444,8 +2444,8 @@ packages:
     peerDependencies:
       prettier: 3.x
 
-  prettier-plugin-jsdoc@1.9.4:
-    resolution: {integrity: sha512-Bs4wT7Cbv8hE4ylMm4/Ry+bRCC+v7uWD6+1D1uudB8zQkQRWfiXFa4C8tugAz01+pWSXYtyO4Uif5wo4IByOeA==}
+  prettier-plugin-jsdoc@1.10.0:
+    resolution: {integrity: sha512-/ZVEKRnxZUcc2ifk6QLSCEMc6kgMRGLcSuuA3m4BRNyMdNX/axJ+nJfwLWqdGpux0y8IFJaflWSef7BuwtSb5A==}
     engines: {node: '>=14.13.1 || >=16.0.0'}
     peerDependencies:
       prettier: ^3.0.0
@@ -5235,7 +5235,7 @@ snapshots:
     transitivePeerDependencies:
       - postcss
 
-  prettier-plugin-jsdoc@1.9.4(prettier@3.10.3):
+  prettier-plugin-jsdoc@1.10.0(prettier@3.10.3):
     dependencies:
       binary-searching: 2.0.5
       comment-parser: 1.4.11
