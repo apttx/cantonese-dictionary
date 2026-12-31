@@ -79,8 +79,8 @@ importers:
         specifier: 10.0.1
         version: 10.0.1(eslint@10.17.0)
       '@fontsource/dm-sans':
-        specifier: 6.0.0
-        version: 6.0.0
+        specifier: 6.0.1
+        version: 6.0.1
       '@fontsource/ma-shan-zheng':
         specifier: 6.0.0
         version: 6.0.0
@@ -474,8 +474,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource/dm-sans@6.0.0':
-    resolution: {integrity: sha512-tJpDmJmDdjs0IE7RGnELmZOhITiBtoemL6HOvcaD6Li3+itQkPRpCdyTbaQhIY/T+tKg4uyr7TvY1Eo0A+YWAg==}
+  '@fontsource/dm-sans@6.0.1':
+    resolution: {integrity: sha512-OBFc/BHrlh1SaGgEliQilYCUuVUmqfG7YVGDm0DL7HJcj/4QldvYta0kMwc8xYf3Ok6AQyULg9jtJN1713SNuA==}
 
   '@fontsource/ma-shan-zheng@6.0.0':
     resolution: {integrity: sha512-ZDweydplF3XiRwyaTvwiZOrl7b1nK/s7a+MoG+pZgxtSkyelM+hXM7ezCnawyos4jb7pjS9UGCzeXWX9dF5LJg==}
@@ -3246,7 +3246,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource/dm-sans@6.0.0': {}
+  '@fontsource/dm-sans@6.0.1': {}
 
   '@fontsource/ma-shan-zheng@6.0.0': {}
 
